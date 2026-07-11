@@ -1,0 +1,55 @@
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.empty { color: var(--text-muted); font-size: 0.875rem; }
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg3);
+  border-radius: 8px;
+  padding: 10px 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.left  { display: flex; align-items: center; gap: 10px; }
+.right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+
+.name  { font-size: 0.9rem; font-weight: 500; }
+.branch, .meta { font-size: 0.8rem; color: var(--text-muted); }
+
+.link {
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+.link:hover { text-decoration: underline; }
+
+/* Badges */
+.badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.success { background: #14532d; color: var(--success); }
+.failure { background: #450a0a; color: var(--danger); }
+.running { background: #1e3a5f; color: var(--info); }
+.pending { background: #422006; color: var(--warning); }
